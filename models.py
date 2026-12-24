@@ -28,11 +28,12 @@ class Title:
         return f"{self.media_type}:{self.tmdb_id}"
 
     @property
-    def has_rating(self) -> bool:
-        return self.vote_average
-
     def is_watched(self) -> bool:
         return self.status == STATUS_WATCHED
+
+    @property
+    def has_rating(self) -> bool:
+        return self.vote_average > 0
 
     def poster_url(self, size: str = "w342") -> str | None:
         if self.poster_path is None:
@@ -99,6 +100,10 @@ if __name__ == "__main__":
     print(t.is_watched)              # False (new titles aren't in any list yet)
     t.status = STATUS_WATCHED
     print(t.is_watched)              # True
+
+    print(t.has_rating)              # False (no rating set)
+    t.vote_average = 8.4
+    print(t.has_rating)              # True
 
     print(t.poster_url())            # None (no poster set)
     t.poster_path = "/abc.jpg"
