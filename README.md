@@ -14,9 +14,10 @@
 ## Screenshots
 
 <!-- Add your screenshots to a "screenshots" folder and update the file names below -->
-![Home](screenshots/home.png)
-![Details](screenshots/details.png)
-![Watchlist](screenshots/watchlist.png)
+![Home](Screenshots/Home.png)
+![Watchlist](Screenshots/Watchlist.png)
+![Settings](Screenshots/Settings.png)
+
 
 ## Features
 
