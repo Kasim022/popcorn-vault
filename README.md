@@ -91,4 +91,4 @@ flet build windows
 
 © 2026 Kasim. All rights reserved.
 
-The source code is public for transparency. You may view it, but you may not copy, modify, or redistribute it without permission.
+This project is open source.
