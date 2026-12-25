@@ -89,6 +89,4 @@ flet build windows
 
 ## License
 
-© 2026 Kasim. All rights reserved.
-
-This project is open source.
+Released under the MIT License — see [LICENSE](LICENSE) for details.
